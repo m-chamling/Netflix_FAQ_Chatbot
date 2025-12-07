@@ -1,0 +1,15 @@
+# Python venv and cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# MacOS
+.DS_Store
+
+# Secrets
+.env
+
+# Chroma vector store (if persisted)
+chroma/
+chromadb/
